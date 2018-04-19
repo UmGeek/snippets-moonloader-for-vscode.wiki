@@ -10,7 +10,7 @@ Autocomplete support for moon scripts with Moonloader and MoonAdditions function
 
 Use _CTRL+Shit+X_ and open the vscode extensions menu.
 
-install the script moon support extension. 
+install Lua language support for Visual Studio Code. 
 
 `keyring - Lua language support for Visual Studio Code`
 
